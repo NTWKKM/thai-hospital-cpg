@@ -31,19 +31,7 @@ description: Clinical Practice Guideline (CPG) and Practical Bedside Quick-Guide
 
 ### รูปแบบที่ 1: Comprehensive Format (10 บท + 5 ภาคผนวก)
 - **การใช้งาน**: เหมาะสำหรับกลุ่มโรคฉุกเฉินวิกฤต ความเสี่ยงสูง หรือมีอัตราตายสูง (High-Risk / High-Mortality Conditions) เช่น **Anaphylaxis, Sepsis & Septic Shock, STEMI, Acute Stroke, Severe Head Injury, Postpartum Hemorrhage (PPH), DKA**
-- **โครงสร้าง 10 บท + 5 ภาคผนวก**:
-  - **ส่วนนำ**: รหัสโรค ICD-10, ตารางควบคุมเอกสาร (รหัสเอกสาร, วันที่บังคับใช้, รอบทบทวน, ผู้จัดทำ, ประธาน PCT/PTC, ผู้อำนวยการ รพ.)
-  - **บทที่ 1**: วัตถุประสงค์ ขอบข่าย และความรับผิดชอบของทีมสหวิชาชีพ
-  - **บทที่ 2**: คำจำกัดความ พยาธิสรีรวิทยา (รวม Empty Vena Cava Syndrome และ Kounis Syndrome) และสาเหตุที่พบบ่อยในไทย
-  - **บทที่ 3**: การประเมินทางคลินิก การคัดแยก (Triage) เกณฑ์การวินิจฉัย และการตรวจพิเศษ (12-Lead EKG Workup & Troponin)
-  - **บทที่ 4**: แนวทางการรักษาในระยะเฉียบพลัน (Acute Resuscitation Protocol: A-B-C-D-E, ท่าทางป้องกัน Empty Vena Cava, ข้อห้ามถอนเข็ม IV เดิมพร้อม 4 เหตุผล, Adrenaline IM, สารน้ำและ Dual IV lines)
-  - **บทที่ 5**: ภาวะดื้อต่อการรักษา (Refractory State), การให้ยาหยด IV Infusion, ผู้ป่วยกลุ่มพิเศษ (Beta-blockers), ยาเสริม, และแนวทางจัดการ Kounis Syndrome (ห้าม Beta-blockers, ระวัง Vasodilators)
-  - **บทที่ 6**: การเฝ้าระวังภาวะแทรกซ้อน (Biphasic reaction), ระยะเวลาสังเกตอาการ, เกณฑ์ Admit IPD
-  - **บทที่ 7**: เกณฑ์การส่งต่อไปยัง รพท./รพศ. (Referral Criteria: ช็อกดื้อยา, ท่อช่วยหายใจ, สงสัย Kounis Syndrome เพื่อทำ CAG / Cath Lab) และ Safe Transport Checklist บนรถพยาบาล ALS
-  - **บทที่ 8**: การดูแลระยะยาว การจำหน่าย ยารับประทานกลับบ้าน (ระบุยา Prednisolone ว่า "สามารถพิจารณาให้" 3 วันเฉพาะรายที่มีข้อบ่งชี้), Action Plan, บัตรแพ้ยา, การส่งต่อพบ Allergist
-  - **บทที่ 9**: ตัวชี้วัดคุณภาพทางคลินิก (Clinical Quality KPIs) สอดคล้อง HA & Service Plan
-  - **บทที่ 10**: เอกสารอ้างอิงวิชาการฉบับสมบูรณ์ (References)
-  - **ภาคผนวก 5 รายการ**: Fast-track Flowchart, ตารางคำนวณขนาดยาตามน้ำหนัก, ตารางสูตรปรับหยดยา IV Drip, แบบบันทึกทางการพยาบาลและการเฝ้าระวังสัญญาณชีพ (มีช่องประเมิน EKG 12 leads / Troponin / ท่ายกขาสูง / Dual IV), แผนเผชิญเหตุสำหรับผู้ป่วย (Action Plan)
+- **โครงสร้าง 10 บท + 5 ภาคผนวก**: ส่วนนำ (ICD-10, ตารางควบคุมเอกสาร), บทที่ 1–2 (วัตถุประสงค์, พยาธิสรีรวิทยา รวมถึง Empty Vena Cava & Kounis Syndrome), บทที่ 3–4 (Triage, เกณฑ์วินิจฉัย, 12-Lead EKG/Troponin, Acute Resuscitation A-B-C-D-E, ข้อห้ามถอนเข็ม IV เดิม 4 เหตุผล, Dual IV lines), บทที่ 5–7 (ภาวะดื้อยา, Kounis Syndrome, เฝ้าระวัง Biphasic/Admit, เกณฑ์ส่งต่อ Cath Lab/ALS Safe Transport), บทที่ 8–10 (จำหน่าย, "สามารถพิจารณาให้" Prednisolone, Action Plan, KPIs, References) และภาคผนวก 5 รายการ — ดูรายละเอียดครบทั้ง 10 บทและ 4 หลักการคลินิกใน [`references/cpg_chapter_standards.md`](references/cpg_chapter_standards.md)
 
 ### รูปแบบที่ 2: Compact / Clinical Pathway Format (5-6 หมวดตาม Patient Journey)
 - **การใช้งาน**: เหมาะสำหรับกลุ่มโรคความเสี่ยงปานกลางหรือโรคเรื้อรังทั่วไป เช่น **Community-Acquired Pneumonia (CAP), Acute Diarrhea, Dengue Fever (Non-shock), Hypertension, Type 2 DM**
