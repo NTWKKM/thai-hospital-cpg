@@ -37,7 +37,7 @@ thai-hospital-cpg/
 Clone into your Antigravity skills directory:
 
 ```bash
-git clone https://github.com/<your-username>/thai-hospital-cpg.git ~/.gemini/config/skills/thai-hospital-cpg
+git clone https://github.com/NTWKKM/thai-hospital-cpg.git ~/.gemini/config/skills/thai-hospital-cpg
 ```
 
 ## Quick Usage
