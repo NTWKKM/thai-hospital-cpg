@@ -1,0 +1,13 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+
+# macOS metadata
+.DS_Store
+
+# Generated temporary previews or sample outputs
+*.docx
+preview/
